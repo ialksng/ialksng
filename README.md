@@ -13,13 +13,15 @@
   <a href="https://ialksng.me">🌐 ialksng.me</a>
 </p>
 
+<p align="center">
+  <img src="./cover-image.jpg" width="85%" alt="Alok Singh — Developer and Creator" />
+</p>
+
 ---
 
 ## 👨‍💻 About Me
 
-<p align="center">
-  <img src="./cover-image.jpg" width="85%" alt="Alok Singh — Developer and Creator" />
-</p>
+
 
 **Engineering systems, exploring life.**
 
