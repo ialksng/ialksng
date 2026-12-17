@@ -130,6 +130,12 @@ Find me across the internet.
   </a>
 </p>
 
+<p align="center">
+  <a href="https://ialksng.me">🌐 Website</a>
+  &nbsp; · &nbsp;
+  <a href="mailto:hello@ialksng.me">✉️ hello@ialksng.me</a>
+</p>
+
 ---
 
 <p align="center">
