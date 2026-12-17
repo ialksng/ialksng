@@ -131,9 +131,13 @@ Find me across the internet.
 </p>
 
 <p align="center">
-  <a href="https://ialksng.me">🌐 Website</a>
-  &nbsp; · &nbsp;
-  <a href="mailto:hello@ialksng.me">✉️ hello@ialksng.me</a>
+  <a href="https://ialksng.me">
+    <img src="https://img.shields.io/badge/Website-ialksng.me-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" />
+  </a>
+  &nbsp;
+  <a href="mailto:hello@ialksng.me">
+    <img src="https://img.shields.io/badge/Email-hello%40ialksng.me-2563EB?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </p>
 
 ---
