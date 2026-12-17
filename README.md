@@ -20,11 +20,6 @@
 ---
 
 ## 👨‍💻 About Me
-
-
-
-**Engineering systems, exploring life.**
-
 I'm a Computer Science student at **Sharda University** with a strong interest in software engineering, full-stack development, data science, and artificial intelligence.
 
 I enjoy turning ideas into working products, solving engineering problems, and exploring how technology can make everyday life better.
