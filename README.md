@@ -134,9 +134,6 @@ Find me across the internet.
   <a href="https://ialksng.me">
     <img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
   </a>
-  <a href="mailto:hello@ialksng.me">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
 </p>
 
 <p align="center">
@@ -144,10 +141,6 @@ Find me across the internet.
 </p>
 
 ---
-
-<p align="center">
-  <strong>Engineering systems, exploring life.</strong>
-</p>
 
 <p align="center">
   <sub>Made with ♥ by Alok Singh</sub>
