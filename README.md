@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://ialksng.me">
-    <img src="https://img.shields.io/badge/Website-ialksng.me-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="ialksng.me" />
+    <img src="https://img.shields.io/badge/Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="ialksng.me" />
   </a>
 </p>
 
