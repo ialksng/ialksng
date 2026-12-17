@@ -130,16 +130,6 @@ Find me across the internet.
   </a>
 </p>
 
-<p align="center">
-  <a href="https://ialksng.me">
-    <img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="mailto:hello@ialksng.me">hello@ialksng.me</a>
-</p>
-
 ---
 
 <p align="center">
