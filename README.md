@@ -1,17 +1,16 @@
 <!-- ==================== BANNER ==================== -->
 <p align="center">
-  <img src="./Banner.png" width="100%" alt="Alok Singh — GitHub Profile Banner" />
+  <img src="./Banner.png" width="100%" alt="Alok Singh — GitHub Banner" />
 </p>
 
 <h1 align="center">Hey, I'm Alok Singh 👋</h1>
 
-<h3 align="center">Developer · Creator</h3>
+<h3 align="center">Engineering systems, exploring life.</h3>
+
+<p align="center">Developer · Creator</p>
 
 <p align="center">
-  <a href="https://ialksng.me">Website</a> ·
-  <a href="https://www.linkedin.com/in/ialksng/">LinkedIn</a> ·
-  <a href="mailto:hello@ialksng.me">Email</a> ·
-  <a href="https://github.com/ialksng">GitHub</a>
+  <a href="https://ialksng.me">🌐 ialksng.me</a>
 </p>
 
 <p align="center">
@@ -94,10 +93,10 @@ A selection of projects I've worked on.
 
 | Project | Description | Links |
 |---|---|---|
-| **PeerCode** | A collaborative coding platform built to make coding and sharing easier. | [Repository](https://github.com/ialksng/peercode) · [Live Demo](https://ialksng.me/work/projects/peercode/app) |
+| **PeerCode** | A collaborative coding platform. | [Repository](https://github.com/ialksng/peercode) · [Live Demo](https://ialksng.me/work/projects/peercode/app) |
 | **ChatFlow** | A real-time communication application. | [Repository](https://github.com/ialksng/chatflow) · [Live Demo](https://ialksng.me/work/projects/chatflow/app) |
 | **FileWiz** | A file management and utility application. | [Repository](https://github.com/ialksng/filewiz) · [Live Demo](https://ialksng.me/work/projects/filewiz/app) |
-| **Smart Sphere** | A technology project exploring smart and connected experiences. | [Repository](https://github.com/ialksng/smartsphere) · [Live Demo](https://ialksng.me/work/projects/smartsphere/app) |
+| **Smart Sphere** | A project exploring smart and connected experiences. | [Repository](https://github.com/ialksng/smartsphere) · [Live Demo](https://ialksng.me/work/projects/smartsphere/app) |
 
 <p align="center">
   <a href="https://github.com/ialksng?tab=repositories">
@@ -109,22 +108,49 @@ A selection of projects I've worked on.
 
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with developers, learning from others, and exploring opportunities to build useful technology.
+Find me across the internet.
 
 <p align="center">
-  <a href="https://ialksng.me">
-    <img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+  <a href="https://x.com/ialksng">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
   </a>
   <a href="https://www.linkedin.com/in/ialksng/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:hello@ialksng.me">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="https://www.youtube.com/@ialksng">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+  </a>
+  <a href="https://www.instagram.com/ialksng">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://www.facebook.com/ialksng">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+  <a href="https://www.threads.net/@ialksng">
+    <img src="https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white" alt="Threads" />
+  </a>
+  <a href="https://www.pinterest.com/ialksng">
+    <img src="https://img.shields.io/badge/Pinterest-BD081C?style=for-the-badge&logo=pinterest&logoColor=white" alt="Pinterest" />
   </a>
   <a href="https://github.com/ialksng">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
+
+<p align="center">
+  <a href="https://ialksng.me">
+    <img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+  </a>
+  <a href="mailto:hello@ialksng.me">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="mailto:hello@ialksng.me">hello@ialksng.me</a>
+</p>
+
+---
 
 <p align="center">
   <strong>Engineering systems, exploring life.</strong>
