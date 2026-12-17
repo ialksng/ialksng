@@ -13,10 +13,6 @@
   <a href="https://ialksng.me">🌐 ialksng.me</a>
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=1000&color=8B8B8B&center=true&vCenter=true&width=600&lines=Building+digital+products;Exploring+AI+and+new+technologies;Turning+ideas+into+working+software" alt="Typing introduction" />
-</p>
-
 ---
 
 ## 👨‍💻 About Me
